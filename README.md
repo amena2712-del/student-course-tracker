@@ -73,9 +73,14 @@ http://localhost:5173
 3️⃣ Database (PostgreSQL)
 Database name: studentdb
 Table: student
+### Features
+- Student records storage
+- Course status tracking
+- Automatic completed date update
+## Database Preview
 
-
-### What I Learned
+![Database](./database.png)
+### I Learned
 Full-stack development (React + Spring Boot)
 REST API integration
 PostgreSQL database handling
@@ -83,13 +88,6 @@ UI/UX design improvements
 CRUD operations
 Professional project structure
 
-What I Learned
-Full-stack development (React + Spring Boot)
-REST API integration
-PostgreSQL database handling
-UI/UX design improvements
-CRUD operations
-Professional project structure
 
-Author
+Author :
 Developed as a full-stack portfolio project.
