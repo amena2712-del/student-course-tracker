@@ -29,7 +29,7 @@
 ![Database](./database.png)
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ### Frontend
 - React (Vite)
@@ -66,7 +66,7 @@ Open in IntelliJ → Run:
 ```text
 DemoApplication.java
 
-2️ Frontend (React)
+2️) Frontend (React)
 cd fronted
 npm install
 npm run dev
@@ -74,18 +74,20 @@ npm run dev
 Runs on:
 http://localhost:5173
 
-3️ Database (PostgreSQL)
+3️) Database (PostgreSQL)
 Database name: studentdb
 Table: student
-### Features
+
+ Features
 - Student records storage
 - Course status tracking
 - Automatic completed date update
 
 
 
-### What I Learned
------------------------------------
+--------------------------------------------
+## What I Learned
+----------------------------------------------
 Full-stack development (React + Spring Boot)
 REST API integration
 PostgreSQL database handling
@@ -93,7 +95,5 @@ UI/UX design
 CRUD operations
 Professional project structure
 
-
-
-Author :
-Developed as a full-stack portfolio project.
+Author : Developed as a full-stack portfolio project.
+-----------------------END------------------------
