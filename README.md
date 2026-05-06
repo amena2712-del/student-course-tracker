@@ -53,16 +53,16 @@
 
 ---
 
-## ⚙️ How to Run
+##  How to Run
 
-### 1️⃣ Backend (Spring Boot)
+### 1 Backend (Spring Boot)
 
 Open in IntelliJ → Run:
 
 ```text
 DemoApplication.java
 
-2️⃣ Frontend (React)
+2️ Frontend (React)
 cd fronted
 npm install
 npm run dev
@@ -70,7 +70,7 @@ npm run dev
 Runs on:
 http://localhost:5173
 
-3️⃣ Database (PostgreSQL)
+3️ Database (PostgreSQL)
 Database name: studentdb
 Table: student
 ### Features
@@ -78,11 +78,13 @@ Table: student
 - Course status tracking
 - Automatic completed date update
 
-
+------
 ## 🖼️ Screenshots
 
-### Dashboard View
-![Dashboard](./database.png)
+
+## Database Preview
+
+![Database](./database.png)
 
 ---
 
