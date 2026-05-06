@@ -83,13 +83,16 @@ Table: student
 ## Database Preview
 
 ![Database](./database.png)
+
+
 ### What I Learned
 Full-stack development (React + Spring Boot)
 REST API integration
 PostgreSQL database handling
-UI/UX design improvements
+UI/UX design 
 CRUD operations
 Professional project structure
+
 
 
 Author :
