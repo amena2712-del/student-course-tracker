@@ -78,14 +78,15 @@ Table: student
 - Course status tracking
 - Automatic completed date update
 
+
 ## 🖼️ Screenshots
 
 ## Database Preview
-
 ![Database](./database.png)
 
 
 ### What I Learned
+-----------------------------------
 Full-stack development (React + Spring Boot)
 REST API integration
 PostgreSQL database handling
