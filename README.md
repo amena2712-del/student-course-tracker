@@ -1,20 +1,22 @@
 # 🎓 University Academic Performance Dashboard
 
-📊 A full-stack web application to manage and monitor student academic performance in the Computer Science department.
+A modern full-stack web application developed to manage and monitor student academic performance for the Computer Science Department.
+
+This project demonstrates full-stack development skills using React, Spring Boot, and PostgreSQL with complete CRUD operations and REST API integration.
 
 ---
 
-## 🚀 Features
+##  Features
 
-- ➕ Add student records
-- ✏️ Edit student details
-- ❌ Delete students
-- 📋 View all records
-- 🔍 Search by name, subject, or status
-- 📊 Dashboard summary cards
-- 🟢 Status badges (Completed / In Progress)
-- 📅 Automatic completed date tracking
-- 🎨 Clean, modern UI
+-  Add student records
+-  Edit student details
+-  Delete students
+-  View all records
+-  Search by name, subject, or status
+-  Dashboard summary cards
+-  Status badges (Completed / In Progress)
+-  Automatic completed date tracking
+-  Clean, modern UI
 
 ---
 
@@ -61,40 +63,36 @@
 
 ### 1 Backend (Spring Boot)
 
-Open in IntelliJ → Run:
+Open the backend project in IntelliJ IDEA and run:
 
-```text
 DemoApplication.java
+Backend runs on: http://localhost:8081
 
-2) Frontend (React)
-cd fronted
-npm install
-npm run dev
+### 2 Frontend (React+ Vite)
+- cd fronted
+- npm install
+- npm run dev
 
 Runs on:
 http://localhost:5173
 
-3️) Database (PostgreSQL)
-Database name: studentdb
-Table: student
+### 3 Database (PostgreSQL)
+- Database name: studentdb
+- Table: student
 
- Features
+Database Features
 - Student records storage
-- Course status tracking
+- Academic course tracking
+- Status management
 - Automatic completed date update
 
 
 
--------------------------------------------------
 What I Learned
------------------------------------------------
-Full-stack development (React + Spring Boot)
-REST API integration
-PostgreSQL database handling
-UI/UX design 
-CRUD operations
-Professional project structure
-
-Author : Developed as a full-stack portfolio project.
------------------------END------------------------
+"Developed as a full-stack portfolio project"
+- Full-stack development (React + Spring Boot)
+- REST API integration
+- PostgreSQL database handling
+- UI/UX design 
+- CRUD operations
 -------------------------------------------------------
