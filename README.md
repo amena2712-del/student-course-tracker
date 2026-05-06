@@ -81,8 +81,10 @@ Table: student
 
 ## 🖼️ Screenshots
 
-## Database Preview
-![Database](./database.png)
+### Dashboard View
+![Dashboard](./database.png)
+
+---
 
 
 ### What I Learned
