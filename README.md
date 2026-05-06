@@ -77,6 +77,9 @@ Table: student
 - Student records storage
 - Course status tracking
 - Automatic completed date update
+
+## 🖼️ Screenshots
+
 ## Database Preview
 
 ![Database](./database.png)
