@@ -80,7 +80,7 @@ Table: student
 ## Database Preview
 
 ![Database](./database.png)
-### I Learned
+### What I Learned
 Full-stack development (React + Spring Boot)
 REST API integration
 PostgreSQL database handling
