@@ -66,7 +66,7 @@ Open in IntelliJ → Run:
 ```text
 DemoApplication.java
 
-2️) Frontend (React)
+2) Frontend (React)
 cd fronted
 npm install
 npm run dev
@@ -85,9 +85,9 @@ Table: student
 
 
 
---------------------------------------------
-## What I Learned
-----------------------------------------------
+-------------------------------------------------
+What I Learned
+-----------------------------------------------
 Full-stack development (React + Spring Boot)
 REST API integration
 PostgreSQL database handling
@@ -97,3 +97,4 @@ Professional project structure
 
 Author : Developed as a full-stack portfolio project.
 -----------------------END------------------------
+-------------------------------------------------------
