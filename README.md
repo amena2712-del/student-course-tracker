@@ -23,6 +23,10 @@
 ### Dashboard View
 ![Dashboard](./screenshot.png)
 
+
+## Database Preview
+
+![Database](./database.png)
 ---
 
 ## 🛠️ Tech Stack
@@ -78,15 +82,6 @@ Table: student
 - Course status tracking
 - Automatic completed date update
 
-------
-## 🖼️ Screenshots
-
-
-## Database Preview
-
-![Database](./database.png)
-
----
 
 
 ### What I Learned
